@@ -1,6 +1,6 @@
-## FASE 1 GRUPOS DE INTERÉS CLAVE Y TEMAS MATERIALES
+# FASE 1 GRUPOS DE INTERÉS CLAVE Y TEMAS MATERIALES
 
-# GRUPOS DE INTERÉS
+## GRUPOS DE INTERÉS
 
 1. Clientes (empresas y organizaciones)
 
@@ -14,7 +14,7 @@ Aunque no pagan directamente, son quienes experimentan el producto final.
 
 Son quienes crean y mantienen los productos digitales, el capital humano de la empresa.
 
-# TEMAS CLAVE 
+## TEMAS CLAVE 
 
 1. Eficiencia energética del código y sostenibilidad digital
 
