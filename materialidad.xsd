@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="empresa_sostenible">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="stakeholder" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:attribute name="nombre" type="xs:string" use="required"/>    <!-- establecemos como cadena el nombre del stakeholder y le damos un valor alto medio o bajo-->
+                        <xs:attribute name="importancia" use="required">
+                            <xs:simpleType>
+                                <xs:restriction base="xs:string">    
+                                    <xs:enumeration value="alta"/>
+                                    <xs:enumeration value="media"/>
+                                    <xs:enumeration value="baja"/>
+                                </xs:restriction>
+                            </xs:simpleType>
+                        </xs:attribute>
+                    </xs:complexType>
+                </xs:element>
+                <xs:element name="tema_material" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="descripcion" type="xs:string"/>      <!-- establecemos la descripción y el tema material como cadena donde el valor solo puede ser ambiental, socil o gobernanza-->
+                        </xs:sequence>
+                        <xs:attribute name="impacto_asg" use="required">
+                            <xs:simpleType>
+                                <xs:restriction base="xs:string">
+                                    <xs:enumeration value="Ambiental"/>
+                                    <xs:enumeration value="Social"/>
+                                    <xs:enumeration value="Gobernanza"/>
+                                </xs:restriction>
+                            </xs:simpleType>
+                        </xs:attribute>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+    
+</xs:schema>

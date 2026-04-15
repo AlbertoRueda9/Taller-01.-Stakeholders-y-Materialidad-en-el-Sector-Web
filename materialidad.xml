@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<empresa_sostenible>
+    <stakeholder nombre="Inversores" importancia="alta" />  <!-- Los stakeholders son los princinpales grupos de la empresa, dandole importancia
+     mayor a los inversores-->
+    <stakeholder nombre="Empleados" importancia="alta" />
+    <stakeholder nombre="Clientes" importancia="alta" />
+    <stakeholder nombre="Ambiente" importancia="alta" />
+    <stakeholder nombre="Proveedores" importancia="media" />
+    <stakeholder nombre="Comunidad" importancia="baja" />
+    
+    <tema_material impacto_asg="Ambiental"> <!-- el triangulo sostenible ASG se refiere al vertie ambiental, social y gobernanza-->
+        <descripcion>Reducción de emisiones de carbono,uso de enegergias renovables y gestión responsable de residuos.</descripcion>
+    </tema_material>
+    <tema_material impacto_asg="Social">
+        <descripcion>La capacidad de la empresa para generar valor humano para sus empleados.</descripcion>
+    </tema_material>
+    <tema_material impacto_asg="Gobernanza">
+        <descripcion>Transparencia, ética empresarial y cumplimiento normativo.</descripcion>
+    </tema_material>
+</empresa_sostenible>
