@@ -39,3 +39,6 @@ Protección contra ciberataques
 Gestión ética de datos
 
 Impacto: confianza del cliente y reputación empresarial
+
+[1] pymes y sostneibilidad. guía para aumentar su impacto ASG
+[2] theherocamp.com Gestión de Stakeholder: 7 pasos asosmbroso para el éxito
